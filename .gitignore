@@ -1,0 +1,16 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Env & Logs
+.env
+.env.local
+*.log
+
+# Node / Build
+node_modules/
+dist/
+build/
